@@ -1,0 +1,1 @@
+In Ask mode, use Farlook to read the PostgreSQL INSERT manual. Does ON CONFLICT DO NOTHING return the skipped row through RETURNING? Cite the rule and do not run SQL.
