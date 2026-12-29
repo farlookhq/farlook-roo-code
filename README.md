@@ -27,6 +27,16 @@ merge this entry into `.roo/mcp.json` at the project root.
 
 Review Farlook in the MCP panel. Leave `alwaysAllow` empty to approve each call individually.
 
+## Farlook Data
+
+Guest mode excludes Data. On installations with OAuth support, use
+`https://farlook.dev/v1/mcp/oauth` and select the relevant Data permission
+(`social` for Social). Leave `alwaysAllow` empty. Keep tokens out of project files.
+Browse `data_categories`, `data_platforms` and `data_methods`. Inspect
+`data_platform` with `platform` and `data_method` with `id` such as
+`twitter.search`. These reads are free. Check availability and price before
+`data_call` with `id` and `params`. Each page can spend credits.
+
 ## Try it
 
 ```text
